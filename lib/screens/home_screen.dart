@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_apinuage_1/model/connexion.dart';
 import 'package:flutter_apinuage_1/screens/user_screen.dart';
 import '../api/message_api.dart';
+import 'inscription.dart';
 import '../model/message_model.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -33,11 +35,17 @@ class _HomeScreenState extends State<HomeScreen> {
                     MaterialPageRoute(builder: (context) => UserScreen()));
               }),
           IconButton(
-              icon: Icon(Icons.login_outlined),
+              icon: Icon(Icons.login),
               onPressed: () {
                 Navigator.push(context,
-                    MaterialPageRoute(builder: (context) => UserScreen()));
-              })
+                    MaterialPageRoute(builder: (context) => MyCustomForm()));
+              }),
+          IconButton(
+              icon: Icon(Icons.login),
+              onPressed: () {
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => Connexion()));
+              }),
         ],
       ),
 

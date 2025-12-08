@@ -15,7 +15,7 @@ class _UserScreenState extends State<UserScreen> {
   void initState() {
     super.initState();
 // Appel de l'API dès l'ouverture de l'écran
-    //futureUsers = UserApi().fetchUsers();
+    futureUsers = UserApi().fetchUsers();
   }
 
   @override
